@@ -1121,7 +1121,6 @@
  "sections": {
   "week": {
    "status": "filled",
-   "window": "2026-12-01 to 2026-12-08",
    "items": [
     {
      "title": "Fado in Chiado (live fado show, paid)",
@@ -1193,7 +1192,6 @@
   },
   "local_news": {
    "status": "filled",
-   "about": "Outlet name as link text only, per rights ruling (register/place-sections-lisboa.md, 4b9ef21, relayed by message). No headline text. Read 2026-12-01T22:32Z.",
    "items": [
     {
      "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
@@ -1239,7 +1237,8 @@
     }
    ],
    "missing": [
-    "Newest LPP item is 28 November: nothing from 29 November to 1 December. No second Lisbon-only outlet read this pass (Público refuses us; Observador's robots rules reserve its content from AI crawlers, so it was not used)."
+    "Newest LPP item is 28 November: nothing from 29 November to 1 December. No second Lisbon-only outlet read this pass (Público refuses us; Observador's robots rules reserve its content from AI crawlers, so it was not used).",
+    "Outlet name as link text only, per rights ruling; no headline text."
    ]
   },
   "council": {
@@ -1248,7 +1247,7 @@
    "missing": [
     "No council title is held. Allowed routes still to try: open-data portal or API with a published licence, a reuse feed robots allows (AgendaLX, as pointers), a written request drafted by rights, a licensed republisher with terms read."
    ],
-   "links_unread": [
+   "links": [
     {
      "name": "Câmara Municipal de Lisboa",
      "url": "https://www.lisboa.pt/",
@@ -1268,7 +1267,11 @@
      "note": "Presented at the Centro Cultural de Belém per LPP, 26 November."
     }
    ],
-   "live_status_links": [
+   "missing": [
+    "No strike notice or disruption was found by search for December 2026; absence of results is not proof there is none.",
+    "Metro, Carris, CP and airport status were not read. ANA's site returned a server error. Roads: no source read."
+   ],
+   "links": [
     {
      "name": "Metro de Lisboa line status",
      "url": "https://www.metrolisboa.pt/",
@@ -1287,10 +1290,6 @@
      "name": "Lisbon airport (ANA)",
      "url": "https://www.ana.pt/"
     }
-   ],
-   "missing": [
-    "No strike notice or disruption was found by search for December 2026; absence of results is not proof there is none.",
-    "Metro, Carris, CP and airport status were not read. ANA's site returned a server error. Roads: no source read."
    ]
   },
   "weather_sea": {
@@ -1308,8 +1307,7 @@
    ],
    "missing": [
     "Nothing is copied or summarised by rule."
-   ],
-   "note": "No IPMA values held. Links only."
+   ]
   },
   "business": {
    "status": "partial",
@@ -1369,20 +1367,10 @@
     }
    ],
    "missing": [
-    "INE series for Lisboa not read this pass. No Lisboa dataset from dados.gov.pt selected yet."
+    "INE series for Lisboa not read this pass. No Lisboa dataset from dados.gov.pt selected yet.",
+    "TML spatial data infrastructure and open data portal (https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/) waits for rights to read its licence."
    ],
-   "pending_terms": [
-    {
-     "title": "TML spatial data infrastructure and open data portal",
-     "url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
-     "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
-     "read_on": "2026-12-01",
-     "read_at": "2026-12-01T22:26Z",
-     "note": "Metropolitan mobility and territory data, per TML."
-    }
-   ],
-   "items": [],
-   "note": "Only commercial-use-allowed entries are listed, per the ruling. TML's portal terms are not read yet, so it waits in pending_terms."
+   "items": []
   }
  }
 }
