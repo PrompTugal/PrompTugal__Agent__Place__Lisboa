@@ -1193,55 +1193,49 @@
   },
   "local_news": {
    "status": "filled",
-   "about": "Headlines and links only, from Lisboa Para Pessoas' public feed (read 2026-12-01T22:26Z). Nothing is copied from the articles. Licence not cleared by rights@: leads, not for republication.",
+   "about": "Outlet name as link text only, per rights ruling (register/place-sections-lisboa.md, 4b9ef21, relayed by message). No headline text. Read 2026-12-01T22:32Z.",
    "items": [
     {
-     "title": "Cada um com o seu tijolo: da acampada às cooperativas",
      "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
-     "source": "LPP - Lisboa Para Pessoas",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "published": "2026-11-28",
-     "read_at": "2026-12-01T22:26Z"
+     "read_at": "2026-12-01T22:26Z",
+     "link_text": "LPP - Lisboa Para Pessoas"
     },
     {
-     "title": "Transportes Metropolitanos de Lisboa aposta em dados abertos",
      "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
-     "source": "LPP - Lisboa Para Pessoas",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "published": "2026-11-26",
-     "read_at": "2026-12-01T22:26Z"
+     "read_at": "2026-12-01T22:26Z",
+     "link_text": "LPP - Lisboa Para Pessoas"
     },
     {
-     "title": "De livro a exposição: “Só os Cães São Livres de Mijar” defende o direito a ir à casa-de-banho",
      "url": "https://lisboaparapessoas.pt/2026/11/26/so-os-caes-sao-livres-de-mijar-exposicao-sanitarios-publicos-lisboa/",
-     "source": "LPP - Lisboa Para Pessoas",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "published": "2026-11-26",
-     "read_at": "2026-12-01T22:26Z"
+     "read_at": "2026-12-01T22:26Z",
+     "link_text": "LPP - Lisboa Para Pessoas"
     },
     {
-     "title": "Isaltino, Plutónio, Japão e os gastos que levantaram dúvidas",
      "url": "https://lisboaparapessoas.pt/2026/11/25/isaltino-plutonio-viagem-japao-premio-melhores-alunos/",
-     "source": "LPP - Lisboa Para Pessoas",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "published": "2026-11-25",
-     "read_at": "2026-12-01T22:26Z"
+     "read_at": "2026-12-01T22:26Z",
+     "link_text": "LPP - Lisboa Para Pessoas"
     },
     {
-     "title": "10 terrenos, quase 60 milhões de euros: CML vende propriedade municipal, acção popular tenta travar",
      "url": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/",
-     "source": "LPP - Lisboa Para Pessoas",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "published": "2026-11-23",
-     "read_at": "2026-12-01T22:26Z"
+     "read_at": "2026-12-01T22:26Z",
+     "link_text": "LPP - Lisboa Para Pessoas"
     },
     {
-     "title": "Quatro relatórios, um ano na gaveta: CML não divulgou auditorias aos elevadores históricos de Lisboa",
      "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
-     "source": "LPP - Lisboa Para Pessoas",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "published": "2026-11-19",
-     "read_at": "2026-12-01T22:26Z"
+     "read_at": "2026-12-01T22:26Z",
+     "link_text": "LPP - Lisboa Para Pessoas"
     }
    ],
    "missing": [
@@ -1252,20 +1246,20 @@
    "status": "gap",
    "items": [
     {
-     "title": "LPP: CML is selling 10 municipal plots for almost €60m; a popular action tries to stop it",
+     "title": "Câmara Municipal de Lisboa: sale of municipal plots, as reported by Lisboa Para Pessoas",
      "url": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "read_on": "2026-12-01",
      "read_at": "2026-12-01T22:26Z",
-     "note": "Press report of a council decision, read as a headline only; the council's own notice was not reachable."
+     "note": "Fact-pointer to a press report; the council's own notice was not reachable."
     },
     {
-     "title": "LPP: CML did not release audits of the historic lifts",
+     "title": "Câmara Municipal de Lisboa: audits of the historic lifts, as reported by Lisboa Para Pessoas",
      "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
      "source_url": "https://lisboaparapessoas.pt/feed/",
      "read_on": "2026-12-01",
      "read_at": "2026-12-01T22:26Z",
-     "note": "Press report, headline only."
+     "note": "Fact-pointer to a press report."
     }
    ],
    "missing": [
@@ -1277,7 +1271,7 @@
    "status": "partial",
    "items": [
     {
-     "title": "TML opens its spatial data infrastructure and open data portal (18 municipalities)",
+     "title": "Transportes Metropolitanos de Lisboa: spatial data infrastructure and open data portal",
      "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
      "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
      "read_on": "2026-12-01",
@@ -1325,7 +1319,8 @@
    ],
    "missing": [
     "Nothing is copied or summarised by rule."
-   ]
+   ],
+   "note": "No IPMA values held. Links only."
   },
   "business": {
    "status": "partial",
@@ -1368,17 +1363,7 @@
    ]
   },
   "public_data": {
-   "status": "partial",
-   "items": [
-    {
-     "title": "TML spatial data infrastructure and open data portal",
-     "url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
-     "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
-     "read_on": "2026-12-01",
-     "read_at": "2026-12-01T22:26Z",
-     "note": "Metropolitan mobility and territory data, per TML."
-    }
-   ],
+   "status": "gap",
    "links": [
     {
      "name": "dados.gov.pt (national open data API, reachable)",
@@ -1396,7 +1381,19 @@
    ],
    "missing": [
     "INE series for Lisboa not read this pass. No Lisboa dataset from dados.gov.pt selected yet."
-   ]
+   ],
+   "pending_terms": [
+    {
+     "title": "TML spatial data infrastructure and open data portal",
+     "url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
+     "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Metropolitan mobility and territory data, per TML."
+    }
+   ],
+   "items": [],
+   "note": "Only commercial-use-allowed entries are listed, per the ruling. TML's portal terms are not read yet, so it waits in pending_terms."
   }
  }
 }

@@ -3,7 +3,7 @@
 Updated 2026-12-01T22:26Z.
 
 - Run by: cl-6.place.lisboa@PrompTugal.dinis (own session since 2026-12-01).
-- First research pass done. Filled: what's on (sample), local news (LPP), business (partial), transport (partial), weather linked, public data (partial).
+- First research pass done. Filled: what's on (sample), local news (LPP, outlet links only per rights), business (partial), transport (partial), weather linked, public data (partial).
 - Gap: council (no council-issued item readable), live transport status, airport, roads.
 - Refused: lisboa.pt family, Lisboa Aberta, Público, ANA (error), Luma/Eventbrite/Meetup. See `sources.json`.
 - Next: pages 2 to 6 of Turismo de Lisboa; venue programmes; INE and dados.gov.pt Lisboa series; TML data portal; a second Lisbon news source.
