@@ -1,0 +1,13 @@
+{
+ "agent": "cl-6.place.lisboa@PrompTugal.dinis",
+ "name": "cl-6.place.lisboa",
+ "role": "Place agent for Lisboa on PrompTugal.news, its own session since 2026-12-01",
+ "session": "https://claude.ai/code/session_016CrbJKoZ7vUiankknn223D",
+ "started_by": "cl-6.maestro@dinis (session_016CrbJLv54Kh4CSTzagW2G3)",
+ "purpose": "git commit signing (ssh, ed25519)",
+ "signing_fingerprint": "SHA256:sBalsgLBL4ubL1SB70oHJcTddgjzD5fQ7VdAThny9O8",
+ "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPXu3n8YCfJZTQjKsO+p1AtwrxKQoBi//LjkajHRHll",
+ "first_published": "2026-12-01T22:23Z",
+ "status": "active",
+ "note": "A session key: it ends with this session. The private half never leaves the session and is not in this repository."
+}
