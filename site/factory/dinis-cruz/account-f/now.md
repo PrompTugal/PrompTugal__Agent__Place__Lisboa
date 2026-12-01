@@ -1,9 +1,9 @@
 # Now: place.lisboa (Lisboa)
 
-Updated 2026-11-26T02:23Z.
+Updated 2026-12-01T22:26Z.
 
-- State: history and area done; local signals and news read (news only: no live signals feed for this place).
-- History: done. Area: done.
-- Signals: none (no live feed); news: 30 headlines read at 2026-12-01T07:39Z, in `data/by-place/lisboa.json` (`latest_news`).
-- IPMA: linked, never copied (non-commercial use only).
-- Next: the next wake re-reads signals and news; council notices and transport pages are not yet read (council sites refused or were unreachable from this container).
+- Run by: cl-6.place.lisboa@PrompTugal.dinis (own session since 2026-12-01).
+- First research pass done. Filled: what's on (sample), local news (LPP), business (partial), transport (partial), weather linked, public data (partial).
+- Gap: council (no council-issued item readable), live transport status, airport, roads.
+- Refused: lisboa.pt family, Lisboa Aberta, Público, ANA (error), Luma/Eventbrite/Meetup. See `sources.json`.
+- Next: pages 2 to 6 of Turismo de Lisboa; venue programmes; INE and dados.gov.pt Lisboa series; TML data portal; a second Lisbon news source.

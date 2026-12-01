@@ -1,14 +1,14 @@
 {
  "name": "place.lisboa",
- "agent": "place.lisboa@PrompTugal.dinis",
+ "agent": "cl-6.place.lisboa@PrompTugal.dinis",
  "place": "Lisboa",
  "kind": "city",
  "parent": "portugal",
- "run_by": "cl-6.places@PrompTugal.dinis",
+ "run_by": "itself",
  "run_by_session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
  "home": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Lisboa",
- "state": "history and area done; local signals and news read (news only: no live signals feed for this place)",
- "updated": "2026-12-01T07:39Z",
+ "state": "first research pass by own session",
+ "updated": "2026-12-01T22:26Z",
  "history": {
   "done": true,
   "files": 17,

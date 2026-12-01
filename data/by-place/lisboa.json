@@ -6,7 +6,7 @@
  "parent": "portugal",
  "status": "live",
  "updated": "2026-12-01",
- "by": "place.lisboa@PrompTugal.dinis",
+ "by": "cl-6.place.lisboa@PrompTugal.dinis",
  "mandate": "PrompTugal.news Lisboa: AI and technology in Lisboa, the capital whose centre of gravity is its universities and research institutes, the Unicorn Factory startup hub and the national AI projects, and what reaches Lisboa from Portugal, Europe and the world. Independent; every fact sourced.",
  "gravity": {
   "text": "Lisboa is where Portugal's AI money and institutions meet. The University of Lisbon is spending over 20 million euros on two AI data centres, INESC-ID has won 27.2 million euros for a sustainable AI centre, and the national language model AMALIA was presented at Técnico's innovation centre. The city's own startup hub, Unicorn Factory Lisboa, runs an AI community with Microsoft, and funded startups such as Augusta Labs and DOJO AI are based here. The city council's own use of AI is thinly documented in what we could read, so research, startups and national projects, not city hall, are Lisboa's centre of gravity.",
@@ -599,7 +599,8 @@
  "extras": [],
  "identity": {
   "key_id": "site.lisboa-promptugal-2",
-  "signed_by": "place.districts@PrompTugal.dinis"
+  "signed_by": "place.districts@PrompTugal.dinis",
+  "note": "Site key signature (.sig) not refreshed: signed commits by cl-6.place.lisboa instead."
  },
  "gaps": [
   "The city council's own sites (lisboa.pt, lisboaaberta.cm-lisboa.pt) still answer 403 to us on 17 November (the page body is a short block page of about 5,000 characters, so there is no content to fetch at an offset). The LxDataLab entry therefore still rests on search snippets, and the council's business desk, news and procurement notices are not reachable. base.gov.pt answers 301 and we did not find a council notice there; Lusa wire copy is not checked.",
@@ -1110,6 +1111,292 @@
     "mentions_place": false,
     "date": null
    }
-  ]
+  ],
+  "lisboa_only_refresh": {
+   "read_at": "2026-12-01T22:26Z",
+   "source_url": "https://lisboaparapessoas.pt/feed/",
+   "items": 6
+  }
+ },
+ "sections": {
+  "week": {
+   "status": "filled",
+   "window": "2026-12-01 to 2026-12-08",
+   "items": [
+    {
+     "title": "Fado in Chiado (live fado show, paid)",
+     "url": "https://www.visitlisboa.com/en/events/fado-in-chiado",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Listed for 2 December by Turismo de Lisboa, the city's tourism board. Venue and price not read.",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "The Eternal Ark: Fernando Pessoa and Posterity (Casa Fernando Pessoa)",
+     "url": "https://www.visitlisboa.com/en/events/the-eternal-ark-fernando-pessoa-and-posterity",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Exhibition ends 6 December 2026.",
+     "date_to": "2026-12-06"
+    },
+    {
+     "title": "Gates that Speak: The Mitra of Lisbon (Santa Casa da Misericórdia de Lisboa)",
+     "url": "https://www.visitlisboa.com/en/events/gates-that-speak-the-mitra-of-lisbon",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Exhibition runs to 22 December 2026.",
+     "date_to": "2026-12-22"
+    },
+    {
+     "title": "Casa-Obsessão (Padrão dos Descobrimentos exhibition)",
+     "url": "https://www.visitlisboa.com/en/events/casa-obsessao",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Runs to 30 December 2026, from €5 to €10.",
+     "date_to": "2026-12-30"
+    },
+    {
+     "title": "LEGO exhibition",
+     "url": "https://www.visitlisboa.com/en/events/lego-exhibition",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Runs to 10 January 2027.",
+     "date_to": "2027-01-10"
+    },
+    {
+     "title": "Fairs and Markets of Príncipe Real (weekly street market, free)",
+     "url": "https://www.visitlisboa.com/en/events/fairs-and-markets-of-principe-real",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Weekly through 2026."
+    },
+    {
+     "title": "Changing the Guard, Palácio Nacional de Belém (free)",
+     "url": "https://www.visitlisboa.com/en/events/changing-the-guard",
+     "source_url": "https://www.visitlisboa.com/en/events",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Third Sunday of the month: next 20 December 2026.",
+     "date": "2026-12-20"
+    }
+   ],
+   "missing": [
+    "Only the first of six pages of Turismo de Lisboa's 108 listings was read, so this is a sample, not the week's full programme.",
+    "Venue programmes (CCB, Culturgest, Gulbenkian, São Luiz, Altice Arena) were not read for dates: the pages are scripted or their robots rules cover the listings. Eventbrite, Luma and Meetup are never read."
+   ]
+  },
+  "local_news": {
+   "status": "filled",
+   "about": "Headlines and links only, from Lisboa Para Pessoas' public feed (read 2026-12-01T22:26Z). Nothing is copied from the articles. Licence not cleared by rights@: leads, not for republication.",
+   "items": [
+    {
+     "title": "Cada um com o seu tijolo: da acampada às cooperativas",
+     "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
+     "source": "LPP - Lisboa Para Pessoas",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "published": "2026-11-28",
+     "read_at": "2026-12-01T22:26Z"
+    },
+    {
+     "title": "Transportes Metropolitanos de Lisboa aposta em dados abertos",
+     "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
+     "source": "LPP - Lisboa Para Pessoas",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "published": "2026-11-26",
+     "read_at": "2026-12-01T22:26Z"
+    },
+    {
+     "title": "De livro a exposição: “Só os Cães São Livres de Mijar” defende o direito a ir à casa-de-banho",
+     "url": "https://lisboaparapessoas.pt/2026/11/26/so-os-caes-sao-livres-de-mijar-exposicao-sanitarios-publicos-lisboa/",
+     "source": "LPP - Lisboa Para Pessoas",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "published": "2026-11-26",
+     "read_at": "2026-12-01T22:26Z"
+    },
+    {
+     "title": "Isaltino, Plutónio, Japão e os gastos que levantaram dúvidas",
+     "url": "https://lisboaparapessoas.pt/2026/11/25/isaltino-plutonio-viagem-japao-premio-melhores-alunos/",
+     "source": "LPP - Lisboa Para Pessoas",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "published": "2026-11-25",
+     "read_at": "2026-12-01T22:26Z"
+    },
+    {
+     "title": "10 terrenos, quase 60 milhões de euros: CML vende propriedade municipal, acção popular tenta travar",
+     "url": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/",
+     "source": "LPP - Lisboa Para Pessoas",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "published": "2026-11-23",
+     "read_at": "2026-12-01T22:26Z"
+    },
+    {
+     "title": "Quatro relatórios, um ano na gaveta: CML não divulgou auditorias aos elevadores históricos de Lisboa",
+     "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
+     "source": "LPP - Lisboa Para Pessoas",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "published": "2026-11-19",
+     "read_at": "2026-12-01T22:26Z"
+    }
+   ],
+   "missing": [
+    "Newest LPP item is 28 November: nothing from 29 November to 1 December. No second Lisbon-only outlet read this pass (Público refuses us; Observador's robots rules reserve its content from AI crawlers, so it was not used)."
+   ]
+  },
+  "council": {
+   "status": "gap",
+   "items": [
+    {
+     "title": "LPP: CML is selling 10 municipal plots for almost €60m; a popular action tries to stop it",
+     "url": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Press report of a council decision, read as a headline only; the council's own notice was not reachable."
+    },
+    {
+     "title": "LPP: CML did not release audits of the historic lifts",
+     "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
+     "source_url": "https://lisboaparapessoas.pt/feed/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Press report, headline only."
+    }
+   ],
+   "missing": [
+    "No council-issued decision or notice was read. lisboa.pt, cm-lisboa.pt and informacoeseservicos.lisboa.pt answer 403 and their robots.txt disallows ClaudeBot, so they are linked, not read.",
+    "The 2027 budget was reported as due for a council vote on 27 November; no outcome was found, so it is not stated."
+   ]
+  },
+  "transport": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "TML opens its spatial data infrastructure and open data portal (18 municipalities)",
+     "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
+     "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Presented at the Centro Cultural de Belém per LPP, 26 November."
+    }
+   ],
+   "live_status_links": [
+    {
+     "name": "Metro de Lisboa line status",
+     "url": "https://www.metrolisboa.pt/",
+     "note": "Status loads by script; not readable here."
+    },
+    {
+     "name": "Carris service changes",
+     "url": "https://www.carris.pt/viaje/alteracoes-de-servico/",
+     "note": "List loads by script; not readable here."
+    },
+    {
+     "name": "CP",
+     "url": "https://www.cp.pt/"
+    },
+    {
+     "name": "Lisbon airport (ANA)",
+     "url": "https://www.ana.pt/"
+    }
+   ],
+   "missing": [
+    "No strike notice or disruption was found by search for December 2026; absence of results is not proof there is none.",
+    "Metro, Carris, CP and airport status were not read. ANA's site returned a server error. Roads: no source read."
+   ]
+  },
+  "weather_sea": {
+   "status": "linked",
+   "links": [
+    {
+     "name": "IPMA: Lisboa forecast and warnings",
+     "url": "https://www.ipma.pt/en/otempo/prev.localidade.hora/",
+     "note": "Non-commercial use only: link, never copied."
+    },
+    {
+     "name": "IPMA: sea state",
+     "url": "https://www.ipma.pt/en/otempo/prev.ondulacao/"
+    }
+   ],
+   "missing": [
+    "Nothing is copied or summarised by rule."
+   ]
+  },
+  "business": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "Unicorn Factory Lisboa: incubation applications",
+     "url": "https://unicornfactorylisboa.com/incubation/",
+     "source_url": "https://unicornfactorylisboa.com/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Home page shows dates 1, 13 and 15 December 2026 beside 'Apply now' without saying which programme each belongs to. Check the programme pages."
+    },
+    {
+     "title": "Unicorn Factory Lisboa: December health break (members only)",
+     "url": "https://unicornfactorylisboa.com/",
+     "source_url": "https://unicornfactorylisboa.com/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Listed on its home page for December; members only."
+    },
+    {
+     "title": "AICEP: Portugal enters Europe's top 10 for tech investment (national, 24 Nov)",
+     "url": "https://www.portugalglobal.pt/en/news/2026/novembro/portugal-enters-europe-s-top-10-for-tech-investment/",
+     "source_url": "https://www.portugalglobal.pt/en/news/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "National item citing Tekever's round; Lisbon base not confirmed here."
+    },
+    {
+     "title": "AICEP: Reach AI, investing in digital research (24 Nov)",
+     "url": "https://www.portugalglobal.pt/en/news/2026/novembro/reach-ai-investing-in-the-new-frontier-of-digital-research/",
+     "source_url": "https://www.portugalglobal.pt/en/news/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Headline only; place of the firm not read."
+    }
+   ],
+   "missing": [
+    "Hub Criativo do Beato site did not respond. Unicorn Factory's events page is a Luma embed, which we do not open, so event dates are missing. AI Connect (4 Dec, AICEP) is in Porto, so left out."
+   ]
+  },
+  "public_data": {
+   "status": "partial",
+   "items": [
+    {
+     "title": "TML spatial data infrastructure and open data portal",
+     "url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
+     "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
+     "read_on": "2026-12-01",
+     "read_at": "2026-12-01T22:26Z",
+     "note": "Metropolitan mobility and territory data, per TML."
+    }
+   ],
+   "links": [
+    {
+     "name": "dados.gov.pt (national open data API, reachable)",
+     "url": "https://dados.gov.pt/"
+    },
+    {
+     "name": "INE",
+     "url": "https://www.ine.pt/"
+    },
+    {
+     "name": "Lisboa Aberta",
+     "url": "https://lisboaaberta.cm-lisboa.pt",
+     "note": "Refused: robots disallow ClaudeBot, 403."
+    }
+   ],
+   "missing": [
+    "INE series for Lisboa not read this pass. No Lisboa dataset from dados.gov.pt selected yet."
+   ]
+  }
  }
 }

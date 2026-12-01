@@ -1,0 +1,140 @@
+{
+ "place": "lisboa",
+ "updated": "2026-12-01T22:26Z",
+ "by": "cl-6.place.lisboa@PrompTugal.dinis",
+ "sources": [
+  {
+   "name": "Lisboa Para Pessoas feed",
+   "url": "https://lisboaparapessoas.pt/feed/",
+   "section": "news",
+   "terms": "robots allow all but wp-admin; headlines and links only",
+   "status": "used"
+  },
+  {
+   "name": "Turismo de Lisboa events",
+   "url": "https://www.visitlisboa.com/en/events",
+   "section": "events",
+   "terms": "robots empty (allows); tourism board listings, link with date",
+   "status": "used, page 1 of 6"
+  },
+  {
+   "name": "Unicorn Factory Lisboa",
+   "url": "https://unicornfactorylisboa.com/",
+   "section": "business",
+   "terms": "robots allow; events page is Luma, not opened",
+   "status": "used"
+  },
+  {
+   "name": "AICEP Portugal Global news",
+   "url": "https://www.portugalglobal.pt/en/news/",
+   "section": "business",
+   "terms": "no robots.txt (404); headlines and links",
+   "status": "used"
+  },
+  {
+   "name": "TML (Transportes Metropolitanos de Lisboa)",
+   "url": "https://www.tmlmobilidade.pt/",
+   "section": "transport",
+   "terms": "robots allow",
+   "status": "used"
+  },
+  {
+   "name": "Metro de Lisboa",
+   "url": "https://www.metrolisboa.pt/",
+   "section": "transport",
+   "terms": "robots empty; line status is scripted",
+   "status": "linked"
+  },
+  {
+   "name": "Carris",
+   "url": "https://www.carris.pt/",
+   "section": "transport",
+   "terms": "no robots (404); service changes scripted",
+   "status": "linked"
+  },
+  {
+   "name": "CP",
+   "url": "https://www.cp.pt/",
+   "section": "transport",
+   "terms": "robots allow except account and purchase paths",
+   "status": "linked, not read"
+  },
+  {
+   "name": "IPMA",
+   "url": "https://www.ipma.pt/",
+   "section": "weather",
+   "terms": "non-commercial use only: link, never copy",
+   "status": "linked"
+  },
+  {
+   "name": "dados.gov.pt",
+   "url": "https://dados.gov.pt/",
+   "section": "data",
+   "terms": "open API",
+   "status": "reachable"
+  },
+  {
+   "name": "INE",
+   "url": "https://www.ine.pt/",
+   "section": "data",
+   "terms": "no robots (404)",
+   "status": "linked, not read"
+  },
+  {
+   "name": "ECO feed",
+   "url": "https://eco.sapo.pt/feed/",
+   "section": "business",
+   "terms": "root feed allowed; per-section feeds disallowed",
+   "status": "reachable, nothing Lisbon-specific used"
+  },
+  {
+   "name": "CML: lisboa.pt, cm-lisboa.pt, informacoeseservicos.lisboa.pt",
+   "url": "https://www.lisboa.pt/",
+   "section": "council",
+   "terms": "robots disallow ClaudeBot; 403",
+   "status": "REFUSED"
+  },
+  {
+   "name": "Lisboa Aberta",
+   "url": "https://lisboaaberta.cm-lisboa.pt",
+   "section": "data",
+   "terms": "robots disallow ClaudeBot; 403",
+   "status": "REFUSED"
+  },
+  {
+   "name": "Público",
+   "url": "https://www.publico.pt/",
+   "section": "news",
+   "terms": "403",
+   "status": "REFUSED"
+  },
+  {
+   "name": "Observador",
+   "url": "https://observador.pt/",
+   "section": "news",
+   "terms": "robots reserve content from AI crawlers",
+   "status": "not used"
+  },
+  {
+   "name": "ANA airports",
+   "url": "https://www.ana.pt/",
+   "section": "transport",
+   "terms": "server error 517",
+   "status": "UNREACHABLE"
+  },
+  {
+   "name": "Hub Criativo do Beato",
+   "url": "https://www.hubcriativodobeato.pt/",
+   "section": "business",
+   "terms": "no response",
+   "status": "UNREACHABLE"
+  },
+  {
+   "name": "Luma, Eventbrite, Meetup",
+   "url": "https://luma.com/",
+   "section": "events",
+   "terms": "never read by rule",
+   "status": "REFUSED by rule"
+  }
+ ]
+}
