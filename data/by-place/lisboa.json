@@ -369,10 +369,10 @@
    "name": "Câmara Municipal de Lisboa (LxDataLab)",
    "type": "public body",
    "url": "https://lisboaaberta.cm-lisboa.pt",
-   "what": "The city council runs the LxDataLab urban data laboratory with universities. Search snippets from its own site mention 2026 challenges on digital twins and AI in asset management, but we could not open the page to confirm them.",
+   "what": "Not read (refused): the council's open-data site refuses us, so only its name and link are kept.",
    "source_url": "https://lisboaaberta.cm-lisboa.pt/index.php/pt/lx-data-lab/desafios",
    "read_on": "2026-11-16",
-   "ai_path": "Sets data and AI research challenges for universities, unconfirmed.",
+   "ai_path": "Not read (refused).",
    "steps": 2
   },
   {
@@ -603,7 +603,7 @@
   "note": "Site key signature (.sig) not refreshed: signed commits by cl-6.place.lisboa instead."
  },
  "gaps": [
-  "The city council's own sites (lisboa.pt, lisboaaberta.cm-lisboa.pt) still answer 403 to us on 17 November (the page body is a short block page of about 5,000 characters, so there is no content to fetch at an offset). The LxDataLab entry therefore still rests on search snippets, and the council's business desk, news and procurement notices are not reachable. base.gov.pt answers 301 and we did not find a council notice there; Lusa wire copy is not checked.",
+  "The city council's own sites (lisboa.pt, lisboaaberta.cm-lisboa.pt) refuse us (403, and robots.txt blocks ClaudeBot). That is a refusal and we do not work round it: they are linked, not read, and the LxDataLab entry is name and link only (not read, refused). Council notices, news and procurement are missing until an allowed route is cleared by rights. base.gov.pt answers 301 and we did not find a council notice there; Lusa wire copy is not checked.",
   "We found no named council business desk or contact for Lisboa. Unicorn Factory Lisboa and Startup Portugal's Lisbon office are the routes we could read. The Unicorn Factory contact page shows a general address that is spelled differently on two of its own pages (the home page footer and a variant with a different spelling on the contacts page), so we link the pages and do not copy an address.",
   "Feeds on 17 November: ECO (works, 22 items, nothing Lisbon-AI since 16 November), NOVA FCT (works but carries only jury notices, not news), Champalimaud (works but holds one stale homepage item from 2018), Startup Portugal (valid but empty), HR Portugal (now answers 403 to us). None found for the council, Unicorn Factory, AICEP or Dealroom. AICEP's news list page is readable as HTML and is the better route.",
   "Lisbon AI Week dates: a press article says 19 to 23 October and the organisers' own page says 21 to 27 September 2026 (and now announces 2027 as coming). We use the organisers' page.",
