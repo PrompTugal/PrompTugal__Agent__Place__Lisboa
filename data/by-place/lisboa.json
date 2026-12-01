@@ -1244,27 +1244,16 @@
   },
   "council": {
    "status": "gap",
-   "items": [
-    {
-     "title": "Câmara Municipal de Lisboa: sale of municipal plots, as reported by Lisboa Para Pessoas",
-     "url": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "read_on": "2026-12-01",
-     "read_at": "2026-12-01T22:26Z",
-     "note": "Fact-pointer to a press report; the council's own notice was not reachable."
-    },
-    {
-     "title": "Câmara Municipal de Lisboa: audits of the historic lifts, as reported by Lisboa Para Pessoas",
-     "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "read_on": "2026-12-01",
-     "read_at": "2026-12-01T22:26Z",
-     "note": "Fact-pointer to a press report."
-    }
-   ],
+   "items": [],
    "missing": [
-    "No council-issued decision or notice was read. lisboa.pt, cm-lisboa.pt and informacoeseservicos.lisboa.pt answer 403 and their robots.txt disallows ClaudeBot, so they are linked, not read.",
-    "The 2027 budget was reported as due for a council vote on 27 November; no outcome was found, so it is not stated."
+    "No council title is held. Allowed routes still to try: open-data portal or API with a published licence, a reuse feed robots allows (AgendaLX, as pointers), a written request drafted by rights, a licensed republisher with terms read."
+   ],
+   "links_unread": [
+    {
+     "name": "Câmara Municipal de Lisboa",
+     "url": "https://www.lisboa.pt/",
+     "note": "Linked, not read: refused to us (403, robots block ClaudeBot). Per rights ruling 01f0748."
+    }
    ]
   },
   "transport": {
