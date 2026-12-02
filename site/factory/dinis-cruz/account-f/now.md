@@ -12,3 +12,5 @@ Updated 2026-12-02T01:13:55Z (feeds route: LPP, Metro de Lisboa, TML in latest_n
 - Feed state: LPP stopped (terms forbid automated collection); Metro de Lisboa and TML link-only; council refused. See sources.json.
 
 - STOPPED 2026-12-02: reading any host except github.com until abp's host grant P29 is in force. Host list in sources.json (hosts_read). Nothing read since.
+
+- Handover for the successor: handover.md (2026-12-02).
