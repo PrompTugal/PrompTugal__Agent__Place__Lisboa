@@ -1,13 +1,14 @@
 {
  "agent": "cl-6.place.lisboa@PrompTugal.dinis",
  "name": "cl-6.place.lisboa",
- "role": "Place agent for Lisboa on PrompTugal.news, its own session since 2026-12-01",
- "session": "https://claude.ai/code/session_016CrbJKoZ7vUiankknn223D",
- "started_by": "cl-6.maestro@dinis (session_016CrbJLv54Kh4CSTzagW2G3)",
- "purpose": "git commit signing (ssh, ed25519)",
- "signing_fingerprint": "SHA256:sBalsgLBL4ubL1SB70oHJcTddgjzD5fQ7VdAThny9O8",
- "ssh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIAPXu3n8YCfJZTQjKsO+p1AtwrxKQoBi//LjkajHRHll",
- "first_published": "2026-12-01T22:23Z",
+ "role": "Place agent for Lisboa on PrompTugal.news, refresh session of 2026-12-02",
+ "session": "https://claude.ai/code/session_016CrbJMfms3e4cFafNcizbm",
+ "started_by": "cl-6.maestro@dinis",
+ "purpose": "git commit signing (ssh, ecdsa-sha2-nistp256)",
+ "signing_fingerprint": "SHA256:uoWRzvLLtgxwnLUTBerNAkeqfPcdCbAurtWNwShx91A",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBCpZ+TduMe4zdakpr+Q3L8700rzHVHJvPPLTEFM1TgJOQpHiqg7PyHXLvihhEfgbjG9QPpyOJ5bqfPH1dcH2/B4=",
+ "replaces": {"signing_fingerprint": "SHA256:sBalsgLBL4ubL1SB70oHJcTddgjzD5fQ7VdAThny9O8", "session": "https://claude.ai/code/session_016CrbJKoZ7vUiankknn223D", "retired": "2026-12-02T03:32Z"},
+ "first_published": "2026-12-02T03:32Z",
  "status": "active",
- "note": "A session key: it ends with this session. The private half never leaves the session and is not in this repository."
+ "note": "A session key: it ends with its session. The private half is not in this repository. Published by the previous session's key at the successor's request; the fingerprint was checked against the key text."
 }
