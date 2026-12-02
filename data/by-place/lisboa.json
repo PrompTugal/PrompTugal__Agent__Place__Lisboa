@@ -771,18 +771,17 @@
  "latest_news": {
   "read_at": "2026-12-02T01:13Z",
   "by": "cl-6.place.lisboa@PrompTugal.dinis",
-  "about": "Title, link, publication date and source only, from feeds the sites link themselves; nothing copied from articles. Nothing older than 7 days. Titles pending a rights ruling (the sections ruling cuts headline text in sections.local_news).",
+  "about": "Link, publication date and source only, from feeds the sites link themselves; no headline text, per maestro and rights. Nothing older than 7 days.",
   "main_headline": {
-   "title": "Autoridades de Transporte Intermunicipais debateram desafios do setor com moderação da TML",
    "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/autoridades-de-transporte-intermunicipais-debateram-desafios-do-setor-com-moderacao-da-tml/",
    "source": "Transportes Metropolitanos de Lisboa",
    "date": "2026-11-30",
    "read_at": "2026-12-02T01:13:55Z",
-   "names_place": true
+   "names_place": true,
+   "link_text": "Transportes Metropolitanos de Lisboa"
   },
   "items": [
    {
-    "title": "Autoridades de Transporte Intermunicipais debateram desafios do setor com moderação da TML",
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/autoridades-de-transporte-intermunicipais-debateram-desafios-do-setor-com-moderacao-da-tml/",
     "published": "2026-11-30T12:41Z",
     "source": "Transportes Metropolitanos de Lisboa",
@@ -790,10 +789,10 @@
     "feed": "https://www.tmlmobilidade.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-30"
+    "date": "2026-11-30",
+    "link_text": "Transportes Metropolitanos de Lisboa"
    },
    {
-    "title": "Cada um com o seu tijolo: da acampada às cooperativas",
     "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
     "published": "2026-11-28T13:58Z",
     "source": "LPP - Lisboa Para Pessoas",
@@ -801,10 +800,10 @@
     "feed": "https://lisboaparapessoas.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-28"
+    "date": "2026-11-28",
+    "link_text": "LPP - Lisboa Para Pessoas"
    },
    {
-    "title": "Linha Verde | Alterações à circulação entre 27 de novembro e 1 de dezembro",
     "url": "https://www.metrolisboa.pt/2026/11/26/linha-verde-alteracoes-a-circulacao-entre-27-de-novembro-e-1-de-dezembro/",
     "published": "2026-11-26T15:53Z",
     "source": "Metropolitano de Lisboa",
@@ -812,10 +811,10 @@
     "feed": "https://www.metrolisboa.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "link_text": "Metropolitano de Lisboa"
    },
    {
-    "title": "Transportes Metropolitanos de Lisboa aposta em dados abertos",
     "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
     "published": "2026-11-26T13:37Z",
     "source": "LPP - Lisboa Para Pessoas",
@@ -823,10 +822,10 @@
     "feed": "https://lisboaparapessoas.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "link_text": "LPP - Lisboa Para Pessoas"
    },
    {
-    "title": "Transportar mais pessoas, gerar mais valor: TML participa no Portugal Mobi Summit",
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/transportar-mais-pessoas-gerar-mais-valor-tml-participa-no-portugal-mobi-summit/",
     "published": "2026-11-26T12:07Z",
     "source": "Transportes Metropolitanos de Lisboa",
@@ -834,10 +833,10 @@
     "feed": "https://www.tmlmobilidade.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "link_text": "Transportes Metropolitanos de Lisboa"
    },
    {
-    "title": "De livro a exposição: “Só os Cães São Livres de Mijar” defende o direito a ir à casa-de-banho",
     "url": "https://lisboaparapessoas.pt/2026/11/26/so-os-caes-sao-livres-de-mijar-exposicao-sanitarios-publicos-lisboa/",
     "published": "2026-11-26T11:16Z",
     "source": "LPP - Lisboa Para Pessoas",
@@ -845,10 +844,10 @@
     "feed": "https://lisboaparapessoas.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "link_text": "LPP - Lisboa Para Pessoas"
    },
    {
-    "title": "TML defende uma rede de transportes públicos cada vez mais integrada na Área Metropolitana de Lisboa",
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/tml-defende-uma-rede-de-transportes-publicos-cada-vez-mais-integrada-na-area-metropolitana-de-lisboa/",
     "published": "2026-11-25T17:33Z",
     "source": "Transportes Metropolitanos de Lisboa",
@@ -856,10 +855,10 @@
     "feed": "https://www.tmlmobilidade.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "link_text": "Transportes Metropolitanos de Lisboa"
    },
    {
-    "title": "Isaltino, Plutónio, Japão e os gastos que levantaram dúvidas",
     "url": "https://lisboaparapessoas.pt/2026/11/25/isaltino-plutonio-viagem-japao-premio-melhores-alunos/",
     "published": "2026-11-25T15:12Z",
     "source": "LPP - Lisboa Para Pessoas",
@@ -867,10 +866,10 @@
     "feed": "https://lisboaparapessoas.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "link_text": "LPP - Lisboa Para Pessoas"
    },
    {
-    "title": "TML lança Infraestrutura de Dados Espaciais para reforçar o conhecimento e o planeamento da mobilidade metropolitana",
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/tml-lanca-infraestrutura-de-dados-espaciais-para-reforcar-o-conhecimento-e-o-planeamento-da-mobilidade-metropolitana/",
     "published": "2026-11-25T13:28Z",
     "source": "Transportes Metropolitanos de Lisboa",
@@ -878,7 +877,8 @@
     "feed": "https://www.tmlmobilidade.pt/feed/",
     "read_at": "2026-12-02T01:13:55Z",
     "mentions_place": true,
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "link_text": "Transportes Metropolitanos de Lisboa"
    }
   ]
  },
