@@ -771,7 +771,7 @@
  "latest_news": {
   "read_at": "2026-12-02T01:13Z",
   "by": "cl-6.place.lisboa@PrompTugal.dinis",
-  "about": "Link, publication date and source only, from feeds the sites link themselves; no headline text, per maestro and rights. Nothing older than 7 days.",
+  "about": "Link-only items from the Metro de Lisboa and TML feeds: link, date, source, outlet as link text. Per rights (0067bc6): their terms allow no copying, so no headline text. The LPP feed is no longer read by an agent (its terms forbid automated collection); LPP links only if hand-picked by a person.",
   "main_headline": {
    "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/autoridades-de-transporte-intermunicipais-debateram-desafios-do-setor-com-moderacao-da-tml/",
    "source": "Transportes Metropolitanos de Lisboa",
@@ -793,17 +793,6 @@
     "link_text": "Transportes Metropolitanos de Lisboa"
    },
    {
-    "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
-    "published": "2026-11-28T13:58Z",
-    "source": "LPP - Lisboa Para Pessoas",
-    "source_site": "https://lisboaparapessoas.pt",
-    "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-12-02T01:13:55Z",
-    "mentions_place": true,
-    "date": "2026-11-28",
-    "link_text": "LPP - Lisboa Para Pessoas"
-   },
-   {
     "url": "https://www.metrolisboa.pt/2026/11/26/linha-verde-alteracoes-a-circulacao-entre-27-de-novembro-e-1-de-dezembro/",
     "published": "2026-11-26T15:53Z",
     "source": "Metropolitano de Lisboa",
@@ -813,17 +802,6 @@
     "mentions_place": true,
     "date": "2026-11-26",
     "link_text": "Metropolitano de Lisboa"
-   },
-   {
-    "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
-    "published": "2026-11-26T13:37Z",
-    "source": "LPP - Lisboa Para Pessoas",
-    "source_site": "https://lisboaparapessoas.pt",
-    "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-12-02T01:13:55Z",
-    "mentions_place": true,
-    "date": "2026-11-26",
-    "link_text": "LPP - Lisboa Para Pessoas"
    },
    {
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/transportar-mais-pessoas-gerar-mais-valor-tml-participa-no-portugal-mobi-summit/",
@@ -837,17 +815,6 @@
     "link_text": "Transportes Metropolitanos de Lisboa"
    },
    {
-    "url": "https://lisboaparapessoas.pt/2026/11/26/so-os-caes-sao-livres-de-mijar-exposicao-sanitarios-publicos-lisboa/",
-    "published": "2026-11-26T11:16Z",
-    "source": "LPP - Lisboa Para Pessoas",
-    "source_site": "https://lisboaparapessoas.pt",
-    "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-12-02T01:13:55Z",
-    "mentions_place": true,
-    "date": "2026-11-26",
-    "link_text": "LPP - Lisboa Para Pessoas"
-   },
-   {
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/tml-defende-uma-rede-de-transportes-publicos-cada-vez-mais-integrada-na-area-metropolitana-de-lisboa/",
     "published": "2026-11-25T17:33Z",
     "source": "Transportes Metropolitanos de Lisboa",
@@ -857,17 +824,6 @@
     "mentions_place": true,
     "date": "2026-11-25",
     "link_text": "Transportes Metropolitanos de Lisboa"
-   },
-   {
-    "url": "https://lisboaparapessoas.pt/2026/11/25/isaltino-plutonio-viagem-japao-premio-melhores-alunos/",
-    "published": "2026-11-25T15:12Z",
-    "source": "LPP - Lisboa Para Pessoas",
-    "source_site": "https://lisboaparapessoas.pt",
-    "feed": "https://lisboaparapessoas.pt/feed/",
-    "read_at": "2026-12-02T01:13:55Z",
-    "mentions_place": true,
-    "date": "2026-11-25",
-    "link_text": "LPP - Lisboa Para Pessoas"
    },
    {
     "url": "https://www.tmlmobilidade.pt/comunicacao/noticias/tml-lanca-infraestrutura-de-dados-espaciais-para-reforcar-o-conhecimento-e-o-planeamento-da-mobilidade-metropolitana/",
@@ -955,54 +911,11 @@
    ]
   },
   "local_news": {
-   "status": "filled",
-   "items": [
-    {
-     "url": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "published": "2026-11-28",
-     "read_at": "2026-12-01T22:26Z",
-     "link_text": "LPP - Lisboa Para Pessoas"
-    },
-    {
-     "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "published": "2026-11-26",
-     "read_at": "2026-12-01T22:26Z",
-     "link_text": "LPP - Lisboa Para Pessoas"
-    },
-    {
-     "url": "https://lisboaparapessoas.pt/2026/11/26/so-os-caes-sao-livres-de-mijar-exposicao-sanitarios-publicos-lisboa/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "published": "2026-11-26",
-     "read_at": "2026-12-01T22:26Z",
-     "link_text": "LPP - Lisboa Para Pessoas"
-    },
-    {
-     "url": "https://lisboaparapessoas.pt/2026/11/25/isaltino-plutonio-viagem-japao-premio-melhores-alunos/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "published": "2026-11-25",
-     "read_at": "2026-12-01T22:26Z",
-     "link_text": "LPP - Lisboa Para Pessoas"
-    },
-    {
-     "url": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "published": "2026-11-23",
-     "read_at": "2026-12-01T22:26Z",
-     "link_text": "LPP - Lisboa Para Pessoas"
-    },
-    {
-     "url": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris/",
-     "source_url": "https://lisboaparapessoas.pt/feed/",
-     "published": "2026-11-19",
-     "read_at": "2026-12-01T22:26Z",
-     "link_text": "LPP - Lisboa Para Pessoas"
-    }
-   ],
+   "status": "gap",
+   "items": [],
    "missing": [
-    "Newest LPP item is 28 November: nothing from 29 November to 1 December. No second Lisbon-only outlet read this pass (Público refuses us; Observador's robots rules reserve its content from AI crawlers, so it was not used).",
-    "Outlet name as link text only, per rights ruling; no headline text."
+    "LPP items removed: its terms (art. 6) forbid automated collection. Only hand-picked links with the outlet name as link text are allowed.",
+    "No other Lisbon-only outlet with a licence cleared."
    ]
   },
   "council": {
@@ -1024,11 +937,11 @@
    "items": [
     {
      "title": "Transportes Metropolitanos de Lisboa: spatial data infrastructure and open data portal",
-     "url": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml/",
+     "url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
      "source_url": "https://www.tmlmobilidade.pt/projetos-e-atividades/ferramentas-de-planeamento/ide-infraestrutura-de-dd/",
      "read_on": "2026-12-01",
      "read_at": "2026-12-01T22:26Z",
-     "note": "Presented at the Centro Cultural de Belém per LPP, 26 November."
+     "note": "Pointer to TML's own page; link only."
     }
    ],
    "missing": [

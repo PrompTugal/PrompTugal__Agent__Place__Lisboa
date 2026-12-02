@@ -136,8 +136,8 @@
    "owner": "Lisboa Para Pessoas (media outlet)",
    "found_via": "rel=alternate link in the site's own page head",
    "read_on": "2026-12-02",
-   "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@",
-   "status": "used"
+   "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@; rights 0067bc6: hand-picked links only",
+   "status": "STOPPED 2026-12-02: terms art. 6 forbid automated collection; not read by an agent again"
   },
   {
    "name": "Metropolitano de Lisboa feed",
@@ -147,7 +147,7 @@
    "found_via": "rel=alternate link in the site's own page head",
    "read_on": "2026-12-02",
    "terms": "robots.txt empty, so no restriction (read 2026-12-02); site licence terms not yet checked by rights@",
-   "status": "used"
+   "status": "link-only (rights 0067bc6): terms allow no copying; a feed and robots are not a licence"
   },
   {
    "name": "Transportes Metropolitanos de Lisboa feed",
@@ -157,7 +157,7 @@
    "found_via": "rel=alternate link in the site's own page head",
    "read_on": "2026-12-02",
    "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@",
-   "status": "used"
+   "status": "link-only (rights 0067bc6): terms allow no copying; a feed and robots are not a licence"
   },
   {
    "name": "RTP Notícias feeds page",
