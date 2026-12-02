@@ -9,3 +9,6 @@ Session https://claude.ai/code/session_016CrbJMfms3e4cFafNcizbm. Schema SCHEMA.m
 
 ## Robots reads, 2026-12-02T03:40Z to 03:41Z (abp P36)
 Hosts read, exact URLs, GET once each, no redirect followed, 11 s apart: https://www.ulisboa.pt/robots.txt (200), https://www.ccdr-lvt.pt/robots.txt (200), https://unicornfactorylisboa.com/robots.txt (200, bot challenge page; refused, body deleted). tecnico.ulisboa.pt not read. Outcome in sources.json and searches.json. Fields added: robots.crawl_delay_s, robots.ai_groups, robots.read (schema fields kept).
+
+## P38 reads, 2026-12-02T12:59Z (abp v1.7.70)
+Hosts read, exact URLs, GET once each, 13 s apart, no redirect: https://www.ccdr-lvt.pt/sitemap_index.xml (200), https://www.ulisboa.pt/ (200). Kept: child sitemap addresses with dates; ulisboa feed https://www.ulisboa.pt/rss.xml and listing https://www.ulisboa.pt/noticias. Nothing followed or fetched beyond these.

@@ -1,7 +1,7 @@
 {
  "town": "Lisboa",
  "schema": "SCHEMA.md v0.1 (5f1334e)",
- "updated": "2026-12-02T03:45Z",
+ "updated": "2026-12-02T13:03Z",
  "by": "cl-6.place.lisboa@PrompTugal.dinis",
  "note": "Earlier shape kept in sources-legacy.json (hosts_read, feeds with rights rulings). Entries here are the Editor's first-pass findings, design material until grants and rulings cover each host. No host except github.com read by this agent in this session.",
  "sources": [
@@ -29,7 +29,9 @@
    "status": "usable_feed",
    "reason": "Editor: usable, journalistic use crediting www.ulisboa.pt; robots crawl-delay 10 s",
    "method": "rss",
-   "feeds": [],
+   "feeds": [
+    "https://www.ulisboa.pt/rss.xml"
+   ],
    "sitemaps": [],
    "robots": {
     "disallow_count": 28,
@@ -42,16 +44,18 @@
    "terms": "B+ (rights 07c6915): journalistic use with 'Source: www.ulisboa.pt'; crawl-delay 10 s",
    "items_2026": null,
    "probed_at": "2026-12-02T03:40:39Z",
-   "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant"
+   "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant",
+   "listing": "https://www.ulisboa.pt/noticias",
+   "feed_found": "2026-12-02T12:59:19Z, from the home page link rel=alternate application/rss+xml; address and date only kept (abp P38)"
   },
   {
    "name": "CCDR Lisboa e Vale do Tejo",
    "type": "regional_body",
    "home": "https://www.ccdr-lvt.pt/",
    "host": "www.ccdr-lvt.pt",
-   "status": "usable_feed",
+   "status": "sitemap_only",
    "reason": "Editor: RSS paged back through 2026",
-   "method": "rss paged",
+   "method": "sitemap",
    "feeds": [],
    "sitemaps": [
     "https://www.ccdr-lvt.pt/sitemap_index.xml"
@@ -65,8 +69,24 @@
    },
    "terms": "B (rights 07c6915): titles as fact-pointers with link, source named, read date; no text, images or logos",
    "items_2026": null,
-   "probed_at": "2026-12-02T03:40:51Z",
-   "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant"
+   "probed_at": "2026-12-02T12:59:06Z",
+   "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant",
+   "child_sitemaps_seen": {
+    "post-sitemap1.xml": "2026-12-01T22:44:12+00:00",
+    "post-sitemap2.xml": "2026-11-30T18:42:48+00:00",
+    "post-sitemap3.xml": "2026-11-27T17:23:30+00:00",
+    "post-sitemap4.xml": "2026-11-26T14:03:30+00:00",
+    "page-sitemap1.xml": "2026-12-01T22:34:10+00:00",
+    "page-sitemap2.xml": "2026-11-27T12:12:32+00:00",
+    "study-publications-sitemap.xml": "2026-11-16T10:23:01+00:00",
+    "license-sitemap1.xml": "2026-11-25T16:32:34+00:00",
+    "category-sitemap.xml": "2026-12-01T22:44:12+00:00",
+    "gallery-sitemap.xml": "2025-11-19T16:22:45+00:00",
+    "opnion-sitemap1-3.xml": "2026-09-23",
+    "license-sitemap2-7.xml": "2026-10",
+    "local-sitemap.xml": "2022-06-08T19:28:57+00:00"
+   },
+   "child_sitemaps_note": "lastmod of the sitemap files only, read 2026-12-02T12:59:06Z; none fetched"
   },
   {
    "name": "Unicorn Factory Lisboa",

@@ -48,5 +48,25 @@
   "bytes": 12251,
   "sha256": "f72fadfe13ee10aad31840095f53868349bddbda74e16c1f8a8be1847ffc1eaf",
   "result": "200 but a bot-challenge HTML page, not robots.txt; body deleted; treated as refused"
+ },
+ {
+  "url": "https://www.ccdr-lvt.pt/sitemap_index.xml",
+  "purpose": "list child sitemaps (abp P38)",
+  "at": "2026-12-02T12:59:06Z",
+  "status": "ok",
+  "curl_error": null,
+  "bytes": 2826,
+  "sha256": "1ce1d0a43f4d2d8fbf65b0a128e28b1b57602409066185c611869b0233a9e303",
+  "result": "200 text/xml; 22 child sitemaps with lastmod; no redirect; body not kept"
+ },
+ {
+  "url": "https://www.ulisboa.pt/",
+  "purpose": "find feed or news listing address only (abp P38)",
+  "at": "2026-12-02T12:59:19Z",
+  "status": "ok",
+  "curl_error": null,
+  "bytes": 378283,
+  "sha256": "fe60e8406c4128dc0948fc48c0fa88dc535f19119f6fe265aa0deb5e915f7ae1",
+  "result": "200 text/html; feed /rss.xml and listing /noticias found; no link followed; body deleted"
  }
 ]
