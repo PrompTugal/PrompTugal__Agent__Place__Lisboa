@@ -193,5 +193,98 @@
    "terms": "refused (403, robots block ClaudeBot)",
    "status": "REFUSED: no feed read"
   }
- ]
+ ],
+ "feeds": [
+  {
+   "feed_url": "https://lisboaparapessoas.pt/feed/",
+   "outlet": "Lisboa Para Pessoas",
+   "area": "Lisboa",
+   "terms": "terms art. 6 forbid automated collection (rights 0067bc6)",
+   "status": "STOPPED",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.metrolisboa.pt/feed/",
+   "outlet": "Metropolitano de Lisboa",
+   "area": "Lisboa metro",
+   "terms": "personal use only, link-only (rights 0067bc6)",
+   "status": "link-only",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.tmlmobilidade.pt/feed/",
+   "outlet": "Transportes Metropolitanos de Lisboa",
+   "area": "18 municipalities of the metropolitan area",
+   "terms": "all content TML's property, link-only (rights 0067bc6)",
+   "status": "link-only",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://regiaodelisboa.sapo.pt/feed",
+   "outlet": "Região de Lisboa (Sapo)",
+   "area": "Lisboa region",
+   "terms": "terms page https://regiaodelisboa.sapo.pt/info-page/termos-e-condicoes not yet read; robots allow",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://diariodistrito.sapo.pt/feed/",
+   "outlet": "Diário do Distrito",
+   "area": "Portugal, districts incl. Lisboa and Setúbal",
+   "terms": "robots name ClaudeBot (likely refusal, to confirm with rights)",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.abrilabril.pt/rss.xml",
+   "outlet": "AbrilAbril",
+   "area": "national",
+   "terms": "no terms read; robots allow",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://rss.impresa.pt/feed/latest/mirante.rss",
+   "outlet": "O Mirante",
+   "area": "Santarém, Ribatejo",
+   "terms": "linked from omirante.pt; terms page /termos-de-utilizacao-do-site not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.cascais.pt/rss.xml",
+   "outlet": "Câmara Municipal de Cascais",
+   "area": "Cascais",
+   "terms": "linked from its own site; terms not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.mun-setubal.pt/feed/",
+   "outlet": "Município de Setúbal",
+   "area": "Setúbal",
+   "terms": "linked from its own site; terms page /termos-e-condicoes-de-utilizacao/ not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.cm-amadora.pt/pt/?format=feed&type=rss",
+   "outlet": "Câmara Municipal da Amadora",
+   "area": "Amadora",
+   "terms": "linked from its own site; terms not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  }
+ ],
+ "feeds_not_found": "No feed link seen on its page: DN, CM, Sábado, CNN Portugal, Time Out, Carris, Oeiras, Sintra, Almada. Refused or unreachable: SIC (403), Público (403), Setúbal na Rede (403), Jornal do Alentejo and Santarém município (no response), lisboa.pt (refused). Nothing guessed."
 }
