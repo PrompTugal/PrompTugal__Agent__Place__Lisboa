@@ -286,5 +286,212 @@
    "checked_on": "2026-12-02"
   }
  ],
- "feeds_not_found": "No feed link seen on its page: DN, CM, Sábado, CNN Portugal, Time Out, Carris, Oeiras, Sintra, Almada. Refused or unreachable: SIC (403), Público (403), Setúbal na Rede (403), Jornal do Alentejo and Santarém município (no response), lisboa.pt (refused). Nothing guessed."
+ "feeds_not_found": "No feed link seen on its page: DN, CM, Sábado, CNN Portugal, Time Out, Carris, Oeiras, Sintra, Almada. Refused or unreachable: SIC (403), Público (403), Setúbal na Rede (403), Jornal do Alentejo and Santarém município (no response), lisboa.pt (refused). Nothing guessed.",
+ "hosts_read": {
+  "note": "Every host this session read by GET, with exact paths, 1 to 2 Dec 2026. Reading of all hosts except github.com STOPPED 2026-12-02 per abp ruling relayed by maestro, until P29 is in force.",
+  "hosts": {
+   "www.lisboa.pt": [
+    "/robots.txt",
+    "/"
+   ],
+   "www.cm-lisboa.pt": [
+    "/"
+   ],
+   "informacoeseservicos.lisboa.pt": [
+    "/"
+   ],
+   "lisboaaberta.cm-lisboa.pt": [
+    "/robots.txt"
+   ],
+   "www.metrolisboa.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/"
+   ],
+   "www.carris.pt": [
+    "/robots.txt",
+    "/",
+    "/viaje/alteracoes-de-servico/"
+   ],
+   "www.cp.pt": [
+    "/robots.txt"
+   ],
+   "www.ana.pt": [
+    "/robots.txt"
+   ],
+   "www.tmlmobilidade.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/"
+   ],
+   "www.ine.pt": [
+    "/robots.txt"
+   ],
+   "dados.gov.pt": [
+    "/api/1/datasets/?q=lisboa&page_size=3&sort=-created"
+   ],
+   "www.ipma.pt": [
+    "/en/"
+   ],
+   "www.unicornfactorylisboa.com": [
+    "/robots.txt"
+   ],
+   "unicornfactorylisboa.com": [
+    "/"
+   ],
+   "www.portugalglobal.pt": [
+    "/robots.txt",
+    "/en/news/"
+   ],
+   "startupportugal.com": [
+    "/robots.txt",
+    "/feed/"
+   ],
+   "www.visitlisboa.com": [
+    "/robots.txt",
+    "/en/events",
+    "/en/events?page=2"
+   ],
+   "www.ccb.pt": [
+    "/robots.txt"
+   ],
+   "www.culturgest.pt": [
+    "/robots.txt"
+   ],
+   "www.fundacao.gulbenkian.pt": [
+    "/robots.txt"
+   ],
+   "www.tnsj.pt": [
+    "/robots.txt"
+   ],
+   "www.hubcriativodobeato.pt": [
+    "/"
+   ],
+   "lisboaparapessoas.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/",
+    "/2026/11/26/dados-abertos-tml/",
+    "/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/"
+   ],
+   "eco.sapo.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/"
+   ],
+   "observador.pt": [
+    "/robots.txt",
+    "/feed/"
+   ],
+   "www.publico.pt": [
+    "/robots.txt",
+    "/"
+   ],
+   "www.sapo.pt": [
+    "/robots.txt"
+   ],
+   "www.rtp.pt": [
+    "/robots.txt",
+    "/noticias",
+    "/noticias/rss/feeds"
+   ],
+   "sicnoticias.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.noticiasaominuto.com": [
+    "/",
+    "/robots.txt"
+   ],
+   "24noticias.sapo.pt": [
+    "/",
+    "/feed",
+    "/robots.txt"
+   ],
+   "cnnportugal.iol.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.sabado.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cmjornal.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.jornaldenegocios.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.timeout.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.dn.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.diariodistrito.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.abrilabril.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "regiaodelisboa.sapo.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "omirante.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.noticiasdecoimbra.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "setubalnarede.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.jornaldoalentejo.pt": [
+    "/"
+   ],
+   "www.diariodoalentejo.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-oeiras.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cascais.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-sintra.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-amadora.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-almada.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.mun-setubal.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-santarem.pt": [
+    "/",
+    "/robots.txt"
+   ]
+  }
+ },
+ "stopped": "2026-12-02: no host except github.com is read until abp's P29."
 }

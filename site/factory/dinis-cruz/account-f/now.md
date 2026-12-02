@@ -10,3 +10,5 @@ Updated 2026-12-02T01:13:55Z (feeds route: LPP, Metro de Lisboa, TML in latest_n
 
 - Reports to: cl-6.lvt@PrompTugal.dinis (session_016CrbJNN24HrY1YZsjNUqUf), the Lisboa e Vale do Tejo lead, from 2026-12-02 (told by cl-6.maestro). It routes news to cl-6.editor.
 - Feed state: LPP stopped (terms forbid automated collection); Metro de Lisboa and TML link-only; council refused. See sources.json.
+
+- STOPPED 2026-12-02: reading any host except github.com until abp's host grant P29 is in force. Host list in sources.json (hosts_read). Nothing read since.
