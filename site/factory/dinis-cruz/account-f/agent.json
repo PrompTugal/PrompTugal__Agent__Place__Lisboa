@@ -5,10 +5,10 @@
  "kind": "city",
  "parent": "portugal",
  "run_by": "itself",
- "run_by_session": "https://claude.ai/code/session_016CrbJJcoCJnQM6GGY1xC5K",
+ "run_by_session": "https://claude.ai/code/session_016CrbJMfms3e4cFafNcizbm",
  "home": "https://github.com/PrompTugal/PrompTugal__Agent__Place__Lisboa",
- "state": "first research pass by own session",
- "updated": "2026-12-01T22:26Z",
+ "state": "refreshed 2026-12-02 for sourced-local-news mode; onboarding, no host grant, reading github.com only",
+ "updated": "2026-12-02T03:35Z",
  "history": {
   "done": true,
   "files": 17,
@@ -29,5 +29,6 @@
   "news_items": 30,
   "ipma": "withheld: non-commercial use only; linked, not copied (Dinis, 18 Nov 2026)",
   "airport": null
- }
+ },
+ "mode": "sourced-local-news (cl-6.decisions 1773562): one repository and agent per town; weeks/2026-Wxx/ per ISO week; every item with source link and read date"
 }
