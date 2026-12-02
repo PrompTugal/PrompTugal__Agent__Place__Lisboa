@@ -235,8 +235,8 @@
    "feed_url": "https://diariodistrito.sapo.pt/feed/",
    "outlet": "Diário do Distrito",
    "area": "Portugal, districts incl. Lisboa and Setúbal",
-   "terms": "robots name ClaudeBot (likely refusal, to confirm with rights)",
-   "status": "unclear: not used",
+   "terms": "robots.txt groups ClaudeBot, Claude-User and Claude-SearchBot (read 2026-12-02); treated as refused",
+   "status": "REFUSED: not used",
    "found_via": "link on the outlet's own page, or earlier team read",
    "checked_on": "2026-12-02"
   },
