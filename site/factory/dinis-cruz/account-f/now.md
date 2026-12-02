@@ -7,3 +7,6 @@ Updated 2026-12-02T01:13:55Z (feeds route: LPP, Metro de Lisboa, TML in latest_n
 - Gap: council (no council-issued item readable), live transport status, airport, roads.
 - Refused: lisboa.pt family, Lisboa Aberta, Público, ANA (error), Luma/Eventbrite/Meetup. See `sources.json`.
 - Next: pages 2 to 6 of Turismo de Lisboa; venue programmes; INE and dados.gov.pt Lisboa series; TML data portal; a second Lisbon news source.
+
+- Reports to: cl-6.lvt@PrompTugal.dinis (session_016CrbJNN24HrY1YZsjNUqUf), the Lisboa e Vale do Tejo lead, from 2026-12-02 (told by cl-6.maestro). It routes news to cl-6.editor.
+- Feed state: LPP stopped (terms forbid automated collection); Metro de Lisboa and TML link-only; council refused. See sources.json.
