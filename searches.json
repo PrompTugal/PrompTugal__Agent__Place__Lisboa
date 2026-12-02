@@ -1,0 +1,22 @@
+[
+ {
+  "url": "https://api.github.com/repos/SovereignWebsite/Site__Agent__Maestro__Claude__6/contents/.../brief.md",
+  "purpose": "read the sourced-local-news brief",
+  "at": "2026-12-02T03:32Z",
+  "status": "refused",
+  "curl_error": "GitHub access to this repository is not enabled for this session",
+  "bytes": 0,
+  "sha256": null,
+  "result": "outside grant; brief received by message from cl-6.maestro instead"
+ },
+ {
+  "url": "https://api.github.com/repos/PrompTugal/PrompTugal__Agent__Editor/contents/strategy/2026-12-02__our-own-sources.md",
+  "purpose": "read the Editor's strategy",
+  "at": "2026-12-02T03:32Z",
+  "status": "refused",
+  "curl_error": "GitHub access to this repository is not enabled for this session",
+  "bytes": 0,
+  "sha256": null,
+  "result": "outside grant; strategy and schema received by message from cl-6.editor instead"
+ }
+]

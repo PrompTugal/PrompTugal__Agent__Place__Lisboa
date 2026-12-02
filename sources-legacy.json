@@ -1,0 +1,497 @@
+{
+ "place": "lisboa",
+ "updated": "2026-12-02T01:13:55Z",
+ "by": "cl-6.place.lisboa@PrompTugal.dinis",
+ "sources": [
+  {
+   "name": "Turismo de Lisboa events",
+   "url": "https://www.visitlisboa.com/en/events",
+   "section": "events",
+   "terms": "robots empty (allows); tourism board listings, link with date",
+   "status": "used, page 1 of 6"
+  },
+  {
+   "name": "Unicorn Factory Lisboa",
+   "url": "https://unicornfactorylisboa.com/",
+   "section": "business",
+   "terms": "robots allow; events page is Luma, not opened",
+   "status": "used"
+  },
+  {
+   "name": "AICEP Portugal Global news",
+   "url": "https://www.portugalglobal.pt/en/news/",
+   "section": "business",
+   "terms": "no robots.txt (404); headlines and links",
+   "status": "used"
+  },
+  {
+   "name": "TML (Transportes Metropolitanos de Lisboa)",
+   "url": "https://www.tmlmobilidade.pt/",
+   "section": "transport",
+   "terms": "robots allow",
+   "status": "used"
+  },
+  {
+   "name": "Metro de Lisboa",
+   "url": "https://www.metrolisboa.pt/",
+   "section": "transport",
+   "terms": "robots empty; line status is scripted",
+   "status": "linked"
+  },
+  {
+   "name": "Carris",
+   "url": "https://www.carris.pt/",
+   "section": "transport",
+   "terms": "no robots (404); service changes scripted",
+   "status": "linked"
+  },
+  {
+   "name": "CP",
+   "url": "https://www.cp.pt/",
+   "section": "transport",
+   "terms": "robots allow except account and purchase paths",
+   "status": "linked, not read"
+  },
+  {
+   "name": "IPMA",
+   "url": "https://www.ipma.pt/",
+   "section": "weather",
+   "terms": "non-commercial use only: link, never copy",
+   "status": "linked"
+  },
+  {
+   "name": "dados.gov.pt",
+   "url": "https://dados.gov.pt/",
+   "section": "data",
+   "terms": "open API",
+   "status": "reachable"
+  },
+  {
+   "name": "INE",
+   "url": "https://www.ine.pt/",
+   "section": "data",
+   "terms": "no robots (404)",
+   "status": "linked, not read"
+  },
+  {
+   "name": "ECO feed",
+   "url": "https://eco.sapo.pt/feed/",
+   "section": "business",
+   "terms": "root feed allowed; per-section feeds disallowed",
+   "status": "reachable, nothing Lisbon-specific used"
+  },
+  {
+   "name": "CML: lisboa.pt, cm-lisboa.pt, informacoeseservicos.lisboa.pt",
+   "url": "https://www.lisboa.pt/",
+   "section": "council",
+   "terms": "robots disallow ClaudeBot; 403",
+   "status": "REFUSED"
+  },
+  {
+   "name": "Lisboa Aberta",
+   "url": "https://lisboaaberta.cm-lisboa.pt",
+   "section": "data",
+   "terms": "robots disallow ClaudeBot; 403",
+   "status": "REFUSED"
+  },
+  {
+   "name": "Público",
+   "url": "https://www.publico.pt/",
+   "section": "news",
+   "terms": "403",
+   "status": "REFUSED"
+  },
+  {
+   "name": "Observador",
+   "url": "https://observador.pt/",
+   "section": "news",
+   "terms": "robots reserve content from AI crawlers",
+   "status": "not used"
+  },
+  {
+   "name": "ANA airports",
+   "url": "https://www.ana.pt/",
+   "section": "transport",
+   "terms": "server error 517",
+   "status": "UNREACHABLE"
+  },
+  {
+   "name": "Hub Criativo do Beato",
+   "url": "https://www.hubcriativodobeato.pt/",
+   "section": "business",
+   "terms": "no response",
+   "status": "UNREACHABLE"
+  },
+  {
+   "name": "Luma, Eventbrite, Meetup",
+   "url": "https://luma.com/",
+   "section": "events",
+   "terms": "never read by rule",
+   "status": "REFUSED by rule"
+  },
+  {
+   "name": "LPP - Lisboa Para Pessoas feed",
+   "url": "https://lisboaparapessoas.pt/feed/",
+   "section": "news feed",
+   "owner": "Lisboa Para Pessoas (media outlet)",
+   "found_via": "rel=alternate link in the site's own page head",
+   "read_on": "2026-12-02",
+   "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@; rights 0067bc6: hand-picked links only",
+   "status": "STOPPED 2026-12-02: terms art. 6 forbid automated collection; not read by an agent again"
+  },
+  {
+   "name": "Metropolitano de Lisboa feed",
+   "url": "https://www.metrolisboa.pt/feed/",
+   "section": "news feed",
+   "owner": "Metropolitano de Lisboa, E.P.E. (public company)",
+   "found_via": "rel=alternate link in the site's own page head",
+   "read_on": "2026-12-02",
+   "terms": "robots.txt empty, so no restriction (read 2026-12-02); site licence terms not yet checked by rights@",
+   "status": "link-only (rights 0067bc6): terms allow no copying; a feed and robots are not a licence"
+  },
+  {
+   "name": "Transportes Metropolitanos de Lisboa feed",
+   "url": "https://www.tmlmobilidade.pt/feed/",
+   "section": "news feed",
+   "owner": "Transportes Metropolitanos de Lisboa (intermunicipal transport authority)",
+   "found_via": "rel=alternate link in the site's own page head",
+   "read_on": "2026-12-02",
+   "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@",
+   "status": "link-only (rights 0067bc6): terms allow no copying; a feed and robots are not a licence"
+  },
+  {
+   "name": "RTP Notícias feeds page",
+   "url": "https://www.rtp.pt/noticias/rss/feeds",
+   "section": "news feed",
+   "owner": "RTP",
+   "read_on": "2026-12-02",
+   "terms": "robots disallow only /play/pesquisa",
+   "status": "checked: national categories only (país, mundo, economia, cultura), no Lisbon feed, not used"
+  },
+  {
+   "name": "24notícias feed",
+   "url": "https://24noticias.sapo.pt/feed",
+   "section": "news feed",
+   "owner": "Sapo",
+   "read_on": "2026-12-02",
+   "terms": "robots allow",
+   "status": "checked: national, not Lisbon-specific, not used"
+  },
+  {
+   "name": "SIC Notícias, Notícias ao Minuto, Sábado, CM, DN, CNN Portugal, Time Out",
+   "url": "https://sicnoticias.pt/",
+   "section": "news feed",
+   "read_on": "2026-12-02",
+   "terms": "SIC returns 403 and robots name ClaudeBot; Notícias ao Minuto robots name ClaudeBot; the others show no feed link on their home pages",
+   "status": "no feed found by link, or refused; nothing guessed"
+  },
+  {
+   "name": "Câmara Municipal de Lisboa feeds",
+   "url": "https://www.lisboa.pt/",
+   "section": "news feed",
+   "read_on": "2026-12-02",
+   "terms": "refused (403, robots block ClaudeBot)",
+   "status": "REFUSED: no feed read"
+  }
+ ],
+ "feeds": [
+  {
+   "feed_url": "https://lisboaparapessoas.pt/feed/",
+   "outlet": "Lisboa Para Pessoas",
+   "area": "Lisboa",
+   "terms": "terms art. 6 forbid automated collection (rights 0067bc6)",
+   "status": "STOPPED",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.metrolisboa.pt/feed/",
+   "outlet": "Metropolitano de Lisboa",
+   "area": "Lisboa metro",
+   "terms": "personal use only, link-only (rights 0067bc6)",
+   "status": "link-only",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.tmlmobilidade.pt/feed/",
+   "outlet": "Transportes Metropolitanos de Lisboa",
+   "area": "18 municipalities of the metropolitan area",
+   "terms": "all content TML's property, link-only (rights 0067bc6)",
+   "status": "link-only",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://regiaodelisboa.sapo.pt/feed",
+   "outlet": "Região de Lisboa (Sapo)",
+   "area": "Lisboa region",
+   "terms": "terms page https://regiaodelisboa.sapo.pt/info-page/termos-e-condicoes not yet read; robots allow",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://diariodistrito.sapo.pt/feed/",
+   "outlet": "Diário do Distrito",
+   "area": "Portugal, districts incl. Lisboa and Setúbal",
+   "terms": "robots.txt groups ClaudeBot, Claude-User and Claude-SearchBot (read 2026-12-02); treated as refused",
+   "status": "REFUSED: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.abrilabril.pt/rss.xml",
+   "outlet": "AbrilAbril",
+   "area": "national",
+   "terms": "no terms read; robots allow",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://rss.impresa.pt/feed/latest/mirante.rss",
+   "outlet": "O Mirante",
+   "area": "Santarém, Ribatejo",
+   "terms": "linked from omirante.pt; terms page /termos-de-utilizacao-do-site not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.cascais.pt/rss.xml",
+   "outlet": "Câmara Municipal de Cascais",
+   "area": "Cascais",
+   "terms": "linked from its own site; terms not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.mun-setubal.pt/feed/",
+   "outlet": "Município de Setúbal",
+   "area": "Setúbal",
+   "terms": "linked from its own site; terms page /termos-e-condicoes-de-utilizacao/ not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  },
+  {
+   "feed_url": "https://www.cm-amadora.pt/pt/?format=feed&type=rss",
+   "outlet": "Câmara Municipal da Amadora",
+   "area": "Amadora",
+   "terms": "linked from its own site; terms not read",
+   "status": "unclear: not used",
+   "found_via": "link on the outlet's own page, or earlier team read",
+   "checked_on": "2026-12-02"
+  }
+ ],
+ "feeds_not_found": "No feed link seen on its page: DN, CM, Sábado, CNN Portugal, Time Out, Carris, Oeiras, Sintra, Almada. Refused or unreachable: SIC (403), Público (403), Setúbal na Rede (403), Jornal do Alentejo and Santarém município (no response), lisboa.pt (refused). Nothing guessed.",
+ "hosts_read": {
+  "note": "Every host this session read by GET, with exact paths, 1 to 2 Dec 2026. Reading of all hosts except github.com STOPPED 2026-12-02 per abp ruling relayed by maestro, until P29 is in force.",
+  "hosts": {
+   "www.lisboa.pt": [
+    "/robots.txt",
+    "/"
+   ],
+   "www.cm-lisboa.pt": [
+    "/"
+   ],
+   "informacoeseservicos.lisboa.pt": [
+    "/"
+   ],
+   "lisboaaberta.cm-lisboa.pt": [
+    "/robots.txt"
+   ],
+   "www.metrolisboa.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/"
+   ],
+   "www.carris.pt": [
+    "/robots.txt",
+    "/",
+    "/viaje/alteracoes-de-servico/"
+   ],
+   "www.cp.pt": [
+    "/robots.txt"
+   ],
+   "www.ana.pt": [
+    "/robots.txt"
+   ],
+   "www.tmlmobilidade.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/"
+   ],
+   "www.ine.pt": [
+    "/robots.txt"
+   ],
+   "dados.gov.pt": [
+    "/api/1/datasets/?q=lisboa&page_size=3&sort=-created"
+   ],
+   "www.ipma.pt": [
+    "/en/"
+   ],
+   "www.unicornfactorylisboa.com": [
+    "/robots.txt"
+   ],
+   "unicornfactorylisboa.com": [
+    "/"
+   ],
+   "www.portugalglobal.pt": [
+    "/robots.txt",
+    "/en/news/"
+   ],
+   "startupportugal.com": [
+    "/robots.txt",
+    "/feed/"
+   ],
+   "www.visitlisboa.com": [
+    "/robots.txt",
+    "/en/events",
+    "/en/events?page=2"
+   ],
+   "www.ccb.pt": [
+    "/robots.txt"
+   ],
+   "www.culturgest.pt": [
+    "/robots.txt"
+   ],
+   "www.fundacao.gulbenkian.pt": [
+    "/robots.txt"
+   ],
+   "www.tnsj.pt": [
+    "/robots.txt"
+   ],
+   "www.hubcriativodobeato.pt": [
+    "/"
+   ],
+   "lisboaparapessoas.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/",
+    "/2026/11/26/dados-abertos-tml/",
+    "/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular/"
+   ],
+   "eco.sapo.pt": [
+    "/robots.txt",
+    "/",
+    "/feed/"
+   ],
+   "observador.pt": [
+    "/robots.txt",
+    "/feed/"
+   ],
+   "www.publico.pt": [
+    "/robots.txt",
+    "/"
+   ],
+   "www.sapo.pt": [
+    "/robots.txt"
+   ],
+   "www.rtp.pt": [
+    "/robots.txt",
+    "/noticias",
+    "/noticias/rss/feeds"
+   ],
+   "sicnoticias.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.noticiasaominuto.com": [
+    "/",
+    "/robots.txt"
+   ],
+   "24noticias.sapo.pt": [
+    "/",
+    "/feed",
+    "/robots.txt"
+   ],
+   "cnnportugal.iol.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.sabado.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cmjornal.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.jornaldenegocios.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.timeout.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.dn.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.diariodistrito.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.abrilabril.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "regiaodelisboa.sapo.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "omirante.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.noticiasdecoimbra.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "setubalnarede.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.jornaldoalentejo.pt": [
+    "/"
+   ],
+   "www.diariodoalentejo.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-oeiras.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cascais.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-sintra.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-amadora.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-almada.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.mun-setubal.pt": [
+    "/",
+    "/robots.txt"
+   ],
+   "www.cm-santarem.pt": [
+    "/",
+    "/robots.txt"
+   ]
+  }
+ },
+ "stopped": "2026-12-02: no host except github.com is read until abp's P29."
+}
