@@ -15,7 +15,7 @@ Updated 2026-12-02T01:13:55Z (feeds route: LPP, Metro de Lisboa, TML in latest_n
 
 - Handover for the successor: handover.md (2026-12-02).
 
-## Refresh 2026-12-02T03:35Z (session_016CrbJMfms3e4cFafNcizbm)
+## Refresh 2026-12-02T03:33Z (session_016CrbJMfms3e4cFafNcizbm)
 - New session under record 2026-12-02__homepage-recycle-and-refresh. Own key published (c002723, fingerprint SHA256:uoWRzvLLtgxwnLUTBerNAkeqfPcdCbAurtWNwShx91A); commits signed.
 - New mode: sourced local news, weekly folders weeks/2026-Wxx/. Not started: I cannot yet read the brief, the Editor's strategy or lets/SCHEMA.md (outside my GitHub grant). Asked for access; no host grant for Lisboa in force, so github.com only.
 - Old logic dropped as handover.md lists (LPP feed, council sites, now/ signals file).
