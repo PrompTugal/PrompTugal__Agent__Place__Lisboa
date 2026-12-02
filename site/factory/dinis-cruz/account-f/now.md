@@ -1,6 +1,6 @@
 # Now: place.lisboa (Lisboa)
 
-Updated 2026-12-01T22:26Z.
+Updated 2026-12-02T01:13:55Z (feeds route: LPP, Metro de Lisboa, TML in latest_news; council feed refused, recorded here). Earlier update 2026-12-01T22:26Z.
 
 - Run by: cl-6.place.lisboa@PrompTugal.dinis (own session since 2026-12-01).
 - First research pass done. Filled: what's on (sample), local news (LPP, outlet links only per rights), business (partial), transport (partial), weather linked, public data (partial).

@@ -1,15 +1,8 @@
 {
  "place": "lisboa",
- "updated": "2026-12-01T22:26Z",
+ "updated": "2026-12-02T01:13:55Z",
  "by": "cl-6.place.lisboa@PrompTugal.dinis",
  "sources": [
-  {
-   "name": "Lisboa Para Pessoas feed",
-   "url": "https://lisboaparapessoas.pt/feed/",
-   "section": "news",
-   "terms": "robots allow all but wp-admin; headlines and links only",
-   "status": "used"
-  },
   {
    "name": "Turismo de Lisboa events",
    "url": "https://www.visitlisboa.com/en/events",
@@ -135,6 +128,70 @@
    "section": "events",
    "terms": "never read by rule",
    "status": "REFUSED by rule"
+  },
+  {
+   "name": "LPP - Lisboa Para Pessoas feed",
+   "url": "https://lisboaparapessoas.pt/feed/",
+   "section": "news feed",
+   "owner": "Lisboa Para Pessoas (media outlet)",
+   "found_via": "rel=alternate link in the site's own page head",
+   "read_on": "2026-12-02",
+   "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@",
+   "status": "used"
+  },
+  {
+   "name": "Metropolitano de Lisboa feed",
+   "url": "https://www.metrolisboa.pt/feed/",
+   "section": "news feed",
+   "owner": "Metropolitano de Lisboa, E.P.E. (public company)",
+   "found_via": "rel=alternate link in the site's own page head",
+   "read_on": "2026-12-02",
+   "terms": "robots.txt empty, so no restriction (read 2026-12-02); site licence terms not yet checked by rights@",
+   "status": "used"
+  },
+  {
+   "name": "Transportes Metropolitanos de Lisboa feed",
+   "url": "https://www.tmlmobilidade.pt/feed/",
+   "section": "news feed",
+   "owner": "Transportes Metropolitanos de Lisboa (intermunicipal transport authority)",
+   "found_via": "rel=alternate link in the site's own page head",
+   "read_on": "2026-12-02",
+   "terms": "robots.txt: User-agent * disallows only /wp-admin/ (read 2026-12-02); site licence terms not yet checked by rights@",
+   "status": "used"
+  },
+  {
+   "name": "RTP Notícias feeds page",
+   "url": "https://www.rtp.pt/noticias/rss/feeds",
+   "section": "news feed",
+   "owner": "RTP",
+   "read_on": "2026-12-02",
+   "terms": "robots disallow only /play/pesquisa",
+   "status": "checked: national categories only (país, mundo, economia, cultura), no Lisbon feed, not used"
+  },
+  {
+   "name": "24notícias feed",
+   "url": "https://24noticias.sapo.pt/feed",
+   "section": "news feed",
+   "owner": "Sapo",
+   "read_on": "2026-12-02",
+   "terms": "robots allow",
+   "status": "checked: national, not Lisbon-specific, not used"
+  },
+  {
+   "name": "SIC Notícias, Notícias ao Minuto, Sábado, CM, DN, CNN Portugal, Time Out",
+   "url": "https://sicnoticias.pt/",
+   "section": "news feed",
+   "read_on": "2026-12-02",
+   "terms": "SIC returns 403 and robots name ClaudeBot; Notícias ao Minuto robots name ClaudeBot; the others show no feed link on their home pages",
+   "status": "no feed found by link, or refused; nothing guessed"
+  },
+  {
+   "name": "Câmara Municipal de Lisboa feeds",
+   "url": "https://www.lisboa.pt/",
+   "section": "news feed",
+   "read_on": "2026-12-02",
+   "terms": "refused (403, robots block ClaudeBot)",
+   "status": "REFUSED: no feed read"
   }
  ]
 }
