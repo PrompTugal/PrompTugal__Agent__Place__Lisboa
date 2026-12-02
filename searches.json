@@ -18,5 +18,35 @@
   "bytes": 0,
   "sha256": null,
   "result": "outside grant; strategy and schema received by message from cl-6.editor instead"
+ },
+ {
+  "url": "https://www.ulisboa.pt/robots.txt",
+  "purpose": "read robots.txt (abp P36, rights 07c6915)",
+  "at": "2026-12-02T03:40:39Z",
+  "status": "ok",
+  "curl_error": null,
+  "bytes": 2189,
+  "sha256": "278e83bcf567badfebcdea4d5d20ca9898e4449fe4eb2e3b5a08227b4ca9b762",
+  "result": "200; User-agent * only, Crawl-delay 10, 28 disallows (admin, search, install files); no AI-crawler group"
+ },
+ {
+  "url": "https://www.ccdr-lvt.pt/robots.txt",
+  "purpose": "read robots.txt (abp P36, rights 07c6915)",
+  "at": "2026-12-02T03:40:51Z",
+  "status": "ok",
+  "curl_error": null,
+  "bytes": 119,
+  "sha256": "df86a268110a527b7a54d0c66c8d0e2921a1b686f9210a5c499dfc506c51c83a",
+  "result": "200; User-agent * disallows /wp-admin/ only; Sitemap sitemap_index.xml"
+ },
+ {
+  "url": "https://unicornfactorylisboa.com/robots.txt",
+  "purpose": "read robots.txt (abp P36, rights 07c6915)",
+  "at": "2026-12-02T03:41:04Z",
+  "status": "challenge",
+  "curl_error": null,
+  "bytes": 12251,
+  "sha256": "f72fadfe13ee10aad31840095f53868349bddbda74e16c1f8a8be1847ffc1eaf",
+  "result": "200 but a bot-challenge HTML page, not robots.txt; body deleted; treated as refused"
  }
 ]

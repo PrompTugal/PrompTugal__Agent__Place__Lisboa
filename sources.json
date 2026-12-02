@@ -1,7 +1,7 @@
 {
  "town": "Lisboa",
  "schema": "SCHEMA.md v0.1 (5f1334e)",
- "updated": "2026-12-02T03:40Z",
+ "updated": "2026-12-02T03:45Z",
  "by": "cl-6.place.lisboa@PrompTugal.dinis",
  "note": "Earlier shape kept in sources-legacy.json (hosts_read, feeds with rights rulings). Entries here are the Editor's first-pass findings, design material until grants and rulings cover each host. No host except github.com read by this agent in this session.",
  "sources": [
@@ -16,7 +16,7 @@
    "feeds": [],
    "sitemaps": [],
    "robots": null,
-   "terms": "C: link only, no title (Editor; ruling commit not seen by me)",
+   "terms": "C (rights 07c6915): link, date, source only, no titles; at most one listing page after rights has the exact URLs; not in grant P36",
    "items_2026": null,
    "probed_at": null,
    "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant"
@@ -31,10 +31,17 @@
    "method": "rss",
    "feeds": [],
    "sitemaps": [],
-   "robots": null,
-   "terms": "B+ per Editor; rights ruling commit not seen by me",
+   "robots": {
+    "disallow_count": 28,
+    "disallows_all": false,
+    "blocks_all_for": [],
+    "crawl_delay_s": 10,
+    "ai_groups": "none; only User-agent: *",
+    "read": "2026-12-02T03:40:39Z"
+   },
+   "terms": "B+ (rights 07c6915): journalistic use with 'Source: www.ulisboa.pt'; crawl-delay 10 s",
    "items_2026": null,
-   "probed_at": null,
+   "probed_at": "2026-12-02T03:40:39Z",
    "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant"
   },
   {
@@ -46,11 +53,19 @@
    "reason": "Editor: RSS paged back through 2026",
    "method": "rss paged",
    "feeds": [],
-   "sitemaps": [],
-   "robots": null,
-   "terms": "B per Editor; rights ruling commit not seen by me",
+   "sitemaps": [
+    "https://www.ccdr-lvt.pt/sitemap_index.xml"
+   ],
+   "robots": {
+    "disallow_count": 1,
+    "disallows_all": false,
+    "blocks_all_for": [],
+    "ai_groups": "none; only User-agent: *",
+    "read": "2026-12-02T03:40:51Z"
+   },
+   "terms": "B (rights 07c6915): titles as fact-pointers with link, source named, read date; no text, images or logos",
    "items_2026": null,
-   "probed_at": null,
+   "probed_at": "2026-12-02T03:40:51Z",
    "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant"
   },
   {
@@ -58,15 +73,15 @@
    "type": "startup_hub",
    "home": "https://unicornfactorylisboa.com/",
    "host": "unicornfactorylisboa.com",
-   "status": "sitemap_only",
-   "reason": "Editor: sitemap",
-   "method": "sitemap",
+   "status": "refused",
+   "reason": "robots.txt request answered with a bot challenge page ('One moment, please', reload script), not robots.txt. A challenge is a no (Editor rule 2); not worked round.",
+   "method": "none",
    "feeds": [],
    "sitemaps": [],
    "robots": null,
-   "terms": "B per Editor; rights ruling commit not seen by me",
+   "terms": "B (rights 07c6915), but unusable while the host challenges us",
    "items_2026": null,
-   "probed_at": null,
+   "probed_at": "2026-12-02T03:41:04Z",
    "design_source": "PrompTugal Editor first pass, relayed 2026-12-02T03:34Z; not read by this agent; my own probe waits for a host grant"
   },
   {
